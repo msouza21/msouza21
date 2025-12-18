@@ -16,6 +16,26 @@ Data & AI/ML Engineer in the making, enthusiastic about creating intelligent sys
 
 ---
 
+### 📊 GitHub Stats
+
+<!-- GitHub Stats Card -->
+<img src="https://github-readme-stats.vercel.app/api?username=msouza21&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+
+<!-- Streak Stats -->
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=msouza21&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<!-- Top Languages -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=msouza21&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+---
+
+### 🛠️ Tech Stack Icons
+
+[![Skills](https://skillicons.dev/icons?i=python,sql,pyspark,pandas,numpy,docker,aws,airflow,kafka,pytorch,tableau,powerbi,streamlit&perline=8&theme=dark)](https://skillicons.dev)
+
+---
+
+
 ## 🔧 Key Skills
 - 💻 **Languages:** Python, SQL
 - 🛠️ **Data Engineering:** Spark, Airflow, Kafka, Numpy, Pandas, ETL pipelines, Data Warehousing
